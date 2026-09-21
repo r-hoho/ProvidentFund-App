@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 While in BETA the app stays in the `0.x` range; it graduates to `1.0.0` when stable
 and the BETA badge is dropped.
 
+## [1.2.0] - 2026-09-21
+
+### Added
+- Withdrawal timeline in the confirmation modal (`html/Modals_Withdraw.html` + `html/JS_Withdraw.html`): the projected step sequence is shown before the user acknowledges the conditions, reusing the shared `buildWithdrawalTimeline()` from `html/JS.html`. Rendered in a neutral "preview" variant (`wd-tracker--preview` in `html/CSS.html`) so it reads as information, not an interactive control.
+- Thin separator rule between the modal timeline and the acknowledgement checkbox.
+
+### Changed
+- Deduction steps in the withdrawal timeline now display the payroll-run window `25–27 <Month>` instead of the month-end day, reflecting the 27th payroll run (moving earlier when it falls on a weekend). Display-only — cut-off math, audit-log dates, and email/letter month labels are unchanged.
+- Removed the redundant "Past this month's cut-off" banner from the withdrawal modal; the timeline now conveys the cut-off and last-deduction dates.
+
 ## [1.1.0] - 2026-08-27
 
 ### Added
