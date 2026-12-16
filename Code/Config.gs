@@ -28,3 +28,16 @@ const REL_LABELS = {
   'Friend':   'เพื่อน (Friend)',
   'Other':    'อื่นๆ (Other)'
 };
+
+// ==========================================
+// MONTHLY PF REPORT CONFIGURATION
+// ==========================================
+
+const PF_REPORT_FOLDER_ID = '1g8LagTQIz3Lpz2tTxA4K72ymmtO4FaRX';
+const PF_REPORT_RECIPIENTS = [
+  'navananyeamsiri@airasia.com'
+];
+const SHEET_REPORT_CONFIG = 'Report_Config';
+const PF_REPORT_PROVFUND_ID = 'TAA01';
+const PF_REPORT_TIMEZONE = 'Asia/Bangkok';
+const PF_WEB_APP_LAUNCH_DATE = '2026-08-01';
